@@ -1,0 +1,29 @@
+body {
+    background: linear-gradient(to bottom, #5f9cff, #2c2c9c);
+    font-family: Arial;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    margin: auto;
+}
+
+.botao {
+    display: block;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 25px;
+    border: 2px solid white;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: white;
+    color: #2c2c9c;
+}
